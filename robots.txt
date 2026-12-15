@@ -3,3 +3,5 @@ Disallow: /uk/
 Disallow: /en/
 Disallow: /a/
 Disallow: /mod/
+
+Sitemap: https://unityua.github.io/sitemap.xml

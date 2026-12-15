@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Megabonk Mobile Alternative for Android: DeadBonk, Free Co-op</title>
-<meta name="description" content="Megabonk has no official Android or iOS version. DeadBonk is a free 3D horde survivor inspired by it, built for phones, with Wi-Fi co-op for 1–4 players.">
+<meta name="description" content="Want Megabonk on mobile or Android? There’s no official version. DeadBonk is a free Android game like Megabonk, with 4-player co-op. Get it on Google Play.">
 <link rel="canonical" href="https://unityua.github.io/DeadBonk/like-megabonk-mobile/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#3a87e2">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeadBonk">
-<meta property="og:title" content="Looking for Megabonk on mobile? Try DeadBonk">
-<meta property="og:description" content="Megabonk has no official Android or iOS version. DeadBonk is a free 3D horde survivor inspired by it, built for phones, with Wi-Fi co-op for 1–4 players.">
+<meta property="og:title" content="Like Megabonk, but on mobile">
+<meta property="og:description" content="Want Megabonk on mobile or Android? There’s no official version. DeadBonk is a free Android game like Megabonk, with 4-player co-op. Get it on Google Play.">
 <meta property="og:url" content="https://unityua.github.io/DeadBonk/like-megabonk-mobile/">
 <meta property="og:image" content="https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/og-deadbonk.jpg">
 <meta property="og:image:width" content="1200">
@@ -41,7 +41,6 @@ h2{font-size:clamp(2.3rem,1.6rem + 2.8vw,3.8rem);line-height:1;font-weight:600;c
 h3{font-size:1.65rem;line-height:1.15;font-weight:600;color:var(--bone)}
 .wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
 main>section{padding-block:clamp(2.2rem,4.5vw,3.8rem)}
-.intro{max-width:38em;margin-bottom:2rem}
 .role{color:var(--dust);font-size:1.25rem;line-height:1.2}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:1rem;z-index:9;background:var(--ink);padding:.5rem 1rem}
@@ -59,8 +58,8 @@ main>section{padding-block:clamp(2.2rem,4.5vw,3.8rem)}
 .top{position:relative;display:flex;flex-direction:column;min-height:min(100svh,900px);background:var(--sky) url(img/sky.webp) 50% 100%/2560px 632px repeat-x;overflow:hidden}
 .title{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.1rem;padding:2.5rem 1.25rem 1.5rem;position:relative;z-index:1}
 .logo{width:min(600px,86vw)}
-h1{font-size:clamp(2.1rem,1.4rem + 2.8vw,3.5rem);line-height:1;font-weight:600;max-width:20em;text-wrap:balance;color:#fff}
-.title p{font-size:clamp(1.2rem,1.1rem + .4vw,1.4rem);line-height:1.35;font-weight:700;max-width:33em;color:#fff;text-wrap:balance}
+h1{font-size:clamp(2.4rem,1.5rem + 3.6vw,4.2rem);line-height:1;font-weight:600;max-width:20em;text-wrap:balance;color:#fff}
+.title p{font-size:clamp(1.35rem,1.2rem + .6vw,1.7rem);line-height:1.35;font-weight:700;max-width:33em;color:#fff;text-wrap:balance}
 h1,.title p{text-shadow:2px 0 var(--ink),-2px 0 var(--ink),0 2px var(--ink),0 -2px var(--ink),2px 2px var(--ink),-2px 2px var(--ink),2px -2px var(--ink),-2px -2px var(--ink),0 4px var(--ink)}
 .march{height:172px;position:relative}
 .train{position:absolute;bottom:6px;left:0;display:flex;align-items:flex-end;width:max-content;animation:march 34s linear infinite;animation-delay:-10.6s;will-change:transform}
@@ -89,8 +88,7 @@ main>.coop,main>.last{position:relative;padding:0}
 .coop>img,.last>img{width:100%;height:var(--art);object-fit:cover;object-position:50% 30%}
 .coop::before,.last::before{content:"";position:absolute;left:0;right:0;top:calc(var(--art)*.55);height:calc(var(--art)*.45 + 1px);background:linear-gradient(transparent,var(--soil) 92%)}
 .coop .wrap{margin-top:clamp(-11rem,-12vw,-2rem);position:relative;padding-bottom:clamp(3rem,7vw,5rem)}
-.coop h2{max-width:15em}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem 3rem;max-width:900px;font-size:1.3rem}
+.coop h2{margin-bottom:.2em}
 
 .tablebox{overflow-x:auto;background:var(--night)}
 table{border-collapse:collapse;width:100%}
@@ -116,9 +114,9 @@ main>.heroes{background:linear-gradient(var(--soil),var(--clay) 30%,var(--clay) 
 .lineup li{flex:0 0 232px;scroll-snap-align:center;text-align:center}
 .hero-s{height:340px;width:auto;margin:0 auto 1rem;animation-duration:1.1s;filter:drop-shadow(0 6px 0 rgb(0 0 0/.35))}
 .lineup li:nth-child(even) .hero-s{animation-delay:-.4s}
-.lineup .role{margin:.15rem 0 .3rem;color:var(--gold)}
+.lineup h3{margin-bottom:.15rem}
 
-.maps{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem 1.4rem}
+.maps{display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem 1.4rem}
 .view{position:relative;margin-bottom:.9rem}
 .map{width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 0 0 4px var(--ink);image-rendering:pixelated}
 .boss{position:absolute;right:3%;bottom:-10px;height:86%;width:auto;animation-duration:1s;filter:drop-shadow(0 4px 0 rgb(0 0 0/.4))}
@@ -152,8 +150,7 @@ footer p+p{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
   main>.ground{background-size:auto,1700px 510px;padding-top:4.5rem}
   .gallery{grid-template-columns:1fr}
   .coop>img{object-position:38% 30%}
-  .cols{font-size:1.2rem}
-  .maps{grid-template-columns:1fr}
+    .maps{grid-template-columns:1fr}
   .faq{grid-template-columns:minmax(0,1fr)}
   .gap{width:56px}
   .rack{grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:1.1rem .4rem}
@@ -175,9 +172,9 @@ footer p+p{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
   .gallery img,.rack img{transition:none}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/#game", "name": "DeadBonk: Survivor Roguelite", "alternateName": "DeadBonk", "url": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/", "description": "A free 3D horde survivor roguelite for Android with automatic weapons and Wi-Fi co-op for 1 to 4 players.", "image": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/og-deadbonk.jpg", "screenshot": ["https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-glacial-tyrant-boss.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-co-op-horde.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-level-up-cards.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-climbing-horde.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-wastes-final-boss.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-legendary-chest.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-tavern-hero-select.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-wastes-sunset-boss.webp"], "operatingSystem": "Android 7.1 or newer", "applicationCategory": "GameApplication", "gamePlatform": "Android", "genre": ["Roguelite", "Horde survivor", "Bullet heaven", "Action"], "playMode": ["SinglePlayer", "CoOp"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4}, "installUrl": "https://play.google.com/store/apps/details?id=com.blg.deadbonk", "sameAs": ["https://play.google.com/store/apps/details?id=com.blg.deadbonk", "https://voizeh.itch.io/deadbonk-free-demo"], "author": {"@type": "Organization", "name": "Bogus Laves Games", "url": "https://unityua.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.blg.deadbonk"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/#game", "name": "DeadBonk: Survivor Roguelite", "alternateName": "DeadBonk", "url": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/", "description": "A free 3D horde survivor roguelite for Android with automatic weapons and Wi-Fi co-op for 1 to 4 players.", "image": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/og-deadbonk.jpg", "screenshot": ["https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-glacial-tyrant-boss.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-4-player-co-op.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-level-up-cards.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-climbing-horde.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-last-verdict-final-boss.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-legendary-chest.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-tavern-hero-select.webp", "https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-wastes-sunset-boss.webp"], "operatingSystem": "Android 7.1 or newer", "applicationCategory": "GameApplication", "gamePlatform": "Android", "genre": ["Roguelite", "Horde survivor", "Bullet heaven", "Action"], "playMode": ["SinglePlayer", "CoOp"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4}, "installUrl": "https://play.google.com/store/apps/details?id=com.blg.deadbonk", "sameAs": ["https://play.google.com/store/apps/details?id=com.blg.deadbonk", "https://voizeh.itch.io/deadbonk-free-demo"], "author": {"@type": "Organization", "name": "Bogus Laves Games", "url": "https://unityua.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.blg.deadbonk"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "DeadBonk gameplay trailer", "description": "31 seconds of DeadBonk on Android: hordes, co-op, upgrades, chests and giant bosses.", "thumbnailUrl": ["https://unityua.github.io/DeadBonk/like-megabonk-mobile/img/deadbonk-woodland-castle-horde.webp"], "uploadDate": "2026-12-15T12:00:00+02:00", "duration": "PT31S", "contentUrl": "https://unityua.github.io/DeadBonk/like-megabonk-mobile/video/deadbonk-trailer.mp4"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a Megabonk mobile version?", "acceptedAnswer": {"@type": "Answer", "text": "Not an official one. As of December 2026 Megabonk is sold on Steam for Windows and Linux, and no Android or iOS release has been announced. DeadBonk is a separate Android game in the same genre."}}, {"@type": "Question", "name": "Is there a safe Megabonk APK?", "acceptedAnswer": {"@type": "Answer", "text": "There is no official Megabonk APK, so a file with that name did not come from its developer. DeadBonk installs from Google Play like any other app."}}, {"@type": "Question", "name": "Does DeadBonk have multiplayer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Up to 4 players can share a run when their phones are on the same Wi-Fi network or connected to one phone’s hotspot. One player hosts and the others join. There is no matchmaking over the internet."}}, {"@type": "Question", "name": "Is DeadBonk free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download and play. It shows ads, and you can choose to watch reward videos for bonuses. There are no in-app purchases."}}, {"@type": "Question", "name": "Can I play DeadBonk offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Solo runs work without a connection, and you never need an account."}}, {"@type": "Question", "name": "Which phones can run it?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets with Android 7.1 or newer."}}, {"@type": "Question", "name": "Is DeadBonk on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "No, DeadBonk is only on Android right now. There is also a free browser demo on itch.io that you can play on a computer."}}, {"@type": "Question", "name": "Did the Megabonk developer make DeadBonk?", "acceptedAnswer": {"@type": "Answer", "text": "No. Megabonk is made by vedinad. DeadBonk is made by Bogus Laves Games, with its own heroes, monsters, maps and story. The two are not affiliated."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a Megabonk mobile version?", "acceptedAnswer": {"@type": "Answer", "text": "No. As of December 2026 Megabonk is only on Steam for Windows and Linux, and no mobile version has been announced."}}, {"@type": "Question", "name": "Can I play Megabonk on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Only by streaming. If you own it on PC, Valve’s Steam Link app can stream it to an Android phone while the PC is on. For a game that runs on the phone itself, try DeadBonk."}}, {"@type": "Question", "name": "Is there a Megabonk APK?", "acceptedAnswer": {"@type": "Answer", "text": "Not an official one. A file with that name did not come from the developer, so don’t install it. DeadBonk installs from Google Play."}}, {"@type": "Question", "name": "Is Megabonk on iPhone or iOS?", "acceptedAnswer": {"@type": "Answer", "text": "No. DeadBonk isn’t on iPhone either, it’s Android only for now."}}, {"@type": "Question", "name": "What mobile game is like Megabonk?", "acceptedAnswer": {"@type": "Answer", "text": "DeadBonk. It’s a 3D horde survivor for Android with automatic weapons, level-up choices, chests, shrines and giant bosses, plus co-op. It has its own heroes, monsters and maps."}}, {"@type": "Question", "name": "Does DeadBonk have multiplayer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, co-op for up to 4 players on the same Wi-Fi or one phone’s hotspot. There is no matchmaking over the internet."}}, {"@type": "Question", "name": "Is DeadBonk free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It shows ads and has no in-app purchases."}}, {"@type": "Question", "name": "Does DeadBonk work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, solo runs work without a connection."}}, {"@type": "Question", "name": "Which phones can run DeadBonk?", "acceptedAnswer": {"@type": "Answer", "text": "Phones and tablets with Android 7.1 or newer."}}, {"@type": "Question", "name": "Did the Megabonk developer make DeadBonk?", "acceptedAnswer": {"@type": "Answer", "text": "No. Megabonk is by vedinad, DeadBonk is by Bogus Laves Games. The two are not affiliated."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -185,9 +182,9 @@ footer p+p{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
 <header class="top">
   <div class="title">
     <img class="logo" src="img/deadbonk-logo.webp" width="600" height="120" alt="DeadBonk" fetchpriority="high">
-    <h1>Looking for Megabonk on mobile? Play DeadBonk on Android.</h1>
-    <p>A free 3D horde survivor inspired by Megabonk, made for phones, with co-op for up to 4 players.</p>
-    <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.blg.deadbonk&amp;referrer=utm_source%3Dgithub-pages%26utm_medium%3Dwebsite%26utm_campaign%3Dmegabonk-mobile%26utm_content%3Dhero" rel="noopener"><svg viewBox="0 0 12 12" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h2v1h2v1h2v1h2v1h1v1h1v2h-1v1h-1v1H8v1H6v1H4v1H2z"/></svg>Get it on Google Play</a><a class="btn quiet" href="https://voizeh.itch.io/deadbonk-free-demo" rel="noopener">Try the browser demo</a></div>
+    <h1>Like Megabonk, but on mobile</h1>
+    <p>Free on Android, with 4-player co-op</p>
+    <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.blg.deadbonk&amp;referrer=utm_source%3Dgithub-pages%26utm_medium%3Dwebsite%26utm_campaign%3Dmegabonk-mobile%26utm_content%3Dhero" rel="noopener"><svg viewBox="0 0 12 12" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h2v1h2v1h2v1h2v1h1v1h1v2h-1v1h-1v1H8v1H6v1H4v1H2z"/></svg>Get it on Google Play</a><a class="btn quiet" href="https://voizeh.itch.io/deadbonk-free-demo" rel="noopener">Play the demo</a></div>
   </div>
   <div class="march" aria-hidden="true"><div class="train"><img class="strip mob" src="img/horde-sapjaw.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-thornling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-rotling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-hoarfang.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-sapjaw.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-upyr.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-trollkin.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-thornling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-draugr.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-husk.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-rotling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-hoarfang.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-thornling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-upyr.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-sapjaw.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-draugr.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-trollkin.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><img class="strip mob" src="img/horde-rotling.webp" alt="" width="64" height="64" style="--f:4;--r:1.0000" decoding="async"><span class="gap"></span><img class="strip run" src="img/run-castellan.webp" alt="" width="128" height="128" style="--f:8;--r:1.0000" decoding="async"><img class="strip run" src="img/run-gorrak.webp" alt="" width="128" height="128" style="--f:8;--r:1.0000" decoding="async"><img class="strip run" src="img/run-vesk.webp" alt="" width="128" height="128" style="--f:8;--r:1.0000" decoding="async"><img class="strip run" src="img/run-seraphel.webp" alt="" width="128" height="128" style="--f:8;--r:1.0000" decoding="async"></div></div>
 </header>
@@ -196,61 +193,56 @@ footer p+p{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
 <section class="ground">
   <div class="wrap answer">
     <h2>Is Megabonk on mobile?</h2>
-    <p class="lead"><strong>No. Megabonk has no official Android or iOS version.</strong> It is a PC game sold on Steam for Windows and Linux, and no mobile release has been announced.</p>
-    <p>If you own a PC, <a href="https://store.steampowered.com/app/3405340/Megabonk/" rel="noopener">get the original on Steam</a>. It’s great, and Valve’s Steam Link app can stream it to your phone while the PC is on.</p>
-    <p>If you want a game that runs on the phone itself, on the bus or on the sofa next to a friend, that’s what we built DeadBonk for.</p>
-    <p class="fine">Checked on <time datetime="2026-12-15">15 December 2026</time>. DeadBonk is an independent game by Bogus Laves Games. It is not affiliated with Megabonk or its developer, vedinad.</p>
+    <p class="lead"><strong>No.</strong> <a href="https://store.steampowered.com/app/3405340/Megabonk/" rel="noopener">Megabonk</a> is only on PC. No Android or iOS version has been announced.</p>
+    <p class="lead">So we made DeadBonk.</p>
+    <p class="fine">Checked <time datetime="2026-12-15">15 December 2026</time>. DeadBonk is not affiliated with Megabonk or its developer, vedinad.</p>
   </div>
 </section>
 
 <section class="wrap trailer">
-  <h2>Watch the trailer</h2>
+  <h2>Gameplay</h2>
   <div class="frame"><video controls preload="none" playsinline width="1280" height="720" poster="img/deadbonk-woodland-castle-horde.webp" src="video/deadbonk-trailer.mp4">Your browser can’t play this video. <a href="video/deadbonk-trailer.mp4">Download the trailer</a>.</video></div>
 </section>
 
 <section class="coop">
   <img src="img/art-party-900.webp" srcset="img/art-party-900.webp 900w, img/art-party.webp 1672w" sizes="100vw" width="1672" height="941" alt="Gorrak, Vesk, Castellan and Mavka run from a horde through a desert canyon" loading="lazy" decoding="async">
   <div class="wrap">
-    <h2>Megabonk is a solo game. DeadBonk has co-op.</h2>
-    <div class="cols">
-      <p>Put up to four phones on the same Wi-Fi, or join one phone’s hotspot, and play the same run together. Nobody needs an account.</p>
-      <p>Everyone earns their own XP, gold and loot, so there’s no fighting over chests. When a friend goes down, carry them to a revive shrine and get them back up.</p>
-    </div>
+    <h2>Bring three friends</h2>
+    <p class="lead">Same Wi-Fi or a phone hotspot. No accounts.</p>
   </div>
 </section>
 
 <section class="wrap compare">
-  <h2>DeadBonk and Megabonk side by side</h2>
+  <h2>DeadBonk vs Megabonk</h2>
   <div class="tablebox"><table>
     <thead><tr><td></td><th scope="col">DeadBonk</th><th scope="col">Megabonk</th></tr></thead>
     <tbody>
-    <tr><th scope="row">Plays on</th><td>Android phones and tablets</td><td>Windows and Linux PCs</td></tr>
+    <tr><th scope="row">Plays on</th><td>Android</td><td>Windows, Linux</td></tr>
     <tr><th scope="row">Price</th><td>Free, with ads</td><td>$9.99 on Steam</td></tr>
-    <tr><th scope="row">Players</th><td>1–4, co-op over Wi-Fi or hotspot</td><td>1</td></tr>
-    <tr><th scope="row">Controls</th><td>Touch</td><td>Keyboard and mouse, or controller</td></tr>
-    <tr><th scope="row">Combat</th><td>Weapons fire on their own. You run, jump and dodge.</td><td>Weapons fire on their own. You run, jump and slide.</td></tr>
+    <tr><th scope="row">Players</th><td>1–4, co-op</td><td>1</td></tr>
+    <tr><th scope="row">Controls</th><td>Touch</td><td>Keyboard, controller</td></tr>
+    <tr><th scope="row">Combat</th><td>Automatic</td><td>Automatic</td></tr>
     <tr><th scope="row">Made by</th><td>Bogus Laves Games</td><td>vedinad</td></tr>
     </tbody>
   </table></div>
 </section>
 
 <section class="wrap shots" id="screenshots">
-  <h2>DeadBonk screenshots</h2>
+  <h2>Screenshots</h2>
   <div class="gallery">
-    <figure><a href="img/deadbonk-glacial-tyrant-boss.webp"><img src="img/deadbonk-glacial-tyrant-boss-800.webp" srcset="img/deadbonk-glacial-tyrant-boss-800.webp 800w, img/deadbonk-glacial-tyrant-boss.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="DeadBonk co-op party fighting the Glacial Tyrant, an ice giant, on a frozen lake" loading="lazy" decoding="async"></a><figcaption>Glacial Tyrant, boss of Frostreach</figcaption></figure>
-    <figure><a href="img/deadbonk-co-op-horde.webp"><img src="img/deadbonk-co-op-horde-800.webp" srcset="img/deadbonk-co-op-horde-800.webp 800w, img/deadbonk-co-op-horde.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Four DeadBonk players fight a horde together in the Woodland" loading="lazy" decoding="async"></a><figcaption>Four players, one horde</figcaption></figure>
-    <figure><a href="img/deadbonk-level-up-cards.webp"><img src="img/deadbonk-level-up-cards-800.webp" srcset="img/deadbonk-level-up-cards-800.webp 800w, img/deadbonk-level-up-cards.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="DeadBonk level up screen with four upgrade cards: Sanguine, Ferocity, Cyclone and Boomfruit" loading="lazy" decoding="async"></a><figcaption>Pick an upgrade every level</figcaption></figure>
-    <figure><a href="img/deadbonk-climbing-horde.webp"><img src="img/deadbonk-climbing-horde-800.webp" srcset="img/deadbonk-climbing-horde-800.webp 800w, img/deadbonk-climbing-horde.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Skeletons pile up and climb a canyon wall to reach the hero" loading="lazy" decoding="async"></a><figcaption>High ground won’t save you</figcaption></figure>
-    <figure><a href="img/deadbonk-wastes-final-boss.webp"><img src="img/deadbonk-wastes-final-boss-800.webp" srcset="img/deadbonk-wastes-final-boss-800.webp 800w, img/deadbonk-wastes-final-boss.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="The Last Verdict floats above the desert while skeletons close in" loading="lazy" decoding="async"></a><figcaption>The Last Verdict, the final boss</figcaption></figure>
-    <figure><a href="img/deadbonk-legendary-chest.webp"><img src="img/deadbonk-legendary-chest-800.webp" srcset="img/deadbonk-legendary-chest-800.webp 800w, img/deadbonk-legendary-chest.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="A legendary chest bursts open with gold" loading="lazy" decoding="async"></a><figcaption>A legendary chest</figcaption></figure>
-    <figure><a href="img/deadbonk-tavern-hero-select.webp"><img src="img/deadbonk-tavern-hero-select-800.webp" srcset="img/deadbonk-tavern-hero-select-800.webp 800w, img/deadbonk-tavern-hero-select.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Mavka stands in the tavern on the DeadBonk hero select screen" loading="lazy" decoding="async"></a><figcaption>Pick your hero in the tavern</figcaption></figure>
-    <figure><a href="img/deadbonk-wastes-sunset-boss.webp"><img src="img/deadbonk-wastes-sunset-boss-800.webp" srcset="img/deadbonk-wastes-sunset-boss-800.webp 800w, img/deadbonk-wastes-sunset-boss.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Duneshade and giant skeletons stand under a red desert sky" loading="lazy" decoding="async"></a><figcaption>Duneshade, a boss of the Wastes</figcaption></figure>
+    <figure><a href="img/deadbonk-glacial-tyrant-boss.webp"><img src="img/deadbonk-glacial-tyrant-boss-800.webp" srcset="img/deadbonk-glacial-tyrant-boss-800.webp 800w, img/deadbonk-glacial-tyrant-boss.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="DeadBonk co-op party fighting the Glacial Tyrant, an ice giant, on a frozen lake" loading="lazy" decoding="async"></a><figcaption>Glacial Tyrant</figcaption></figure>
+    <figure><a href="img/deadbonk-4-player-co-op.webp"><img src="img/deadbonk-4-player-co-op-800.webp" srcset="img/deadbonk-4-player-co-op-800.webp 800w, img/deadbonk-4-player-co-op.webp 1200w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Four players in DeadBonk, a co-op game like Megabonk on Android, hold off a horde in the Woodland" loading="lazy" decoding="async"></a><figcaption>4-player co-op</figcaption></figure>
+    <figure><a href="img/deadbonk-level-up-cards.webp"><img src="img/deadbonk-level-up-cards-800.webp" srcset="img/deadbonk-level-up-cards-800.webp 800w, img/deadbonk-level-up-cards.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="DeadBonk level up screen with four upgrade cards: Sanguine, Ferocity, Cyclone and Boomfruit" loading="lazy" decoding="async"></a><figcaption>Level up</figcaption></figure>
+    <figure><a href="img/deadbonk-climbing-horde.webp"><img src="img/deadbonk-climbing-horde-800.webp" srcset="img/deadbonk-climbing-horde-800.webp 800w, img/deadbonk-climbing-horde.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Skeletons pile up and climb a canyon wall to reach the hero" loading="lazy" decoding="async"></a><figcaption>They climb</figcaption></figure>
+    <figure><a href="img/deadbonk-last-verdict-final-boss.webp"><img src="img/deadbonk-last-verdict-final-boss-800.webp" srcset="img/deadbonk-last-verdict-final-boss-800.webp 800w, img/deadbonk-last-verdict-final-boss.webp 1120w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="The Last Verdict floats in his portal above four players in the final arena" loading="lazy" decoding="async"></a><figcaption>The Last Verdict</figcaption></figure>
+    <figure><a href="img/deadbonk-legendary-chest.webp"><img src="img/deadbonk-legendary-chest-800.webp" srcset="img/deadbonk-legendary-chest-800.webp 800w, img/deadbonk-legendary-chest.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="A legendary chest bursts open with gold" loading="lazy" decoding="async"></a><figcaption>Legendary loot</figcaption></figure>
+    <figure><a href="img/deadbonk-tavern-hero-select.webp"><img src="img/deadbonk-tavern-hero-select-800.webp" srcset="img/deadbonk-tavern-hero-select-800.webp 800w, img/deadbonk-tavern-hero-select.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Mavka stands in the tavern on the DeadBonk hero select screen" loading="lazy" decoding="async"></a><figcaption>The tavern</figcaption></figure>
+    <figure><a href="img/deadbonk-wastes-sunset-boss.webp"><img src="img/deadbonk-wastes-sunset-boss-800.webp" srcset="img/deadbonk-wastes-sunset-boss-800.webp 800w, img/deadbonk-wastes-sunset-boss.webp 1600w" sizes="(max-width:760px) 92vw, 570px" width="800" height="450" alt="Duneshade and giant skeletons stand under a red desert sky" loading="lazy" decoding="async"></a><figcaption>Duneshade</figcaption></figure>
   </div>
 </section>
 
 <section class="wrap weapons">
-  <h2>30 weapons that fire themselves</h2>
-  <p class="intro">You steer, they swing. Each level offers a new weapon, a rune or an upgrade, and chests add relics on top. By the end of a good run you can barely see the ground.</p>
+  <h2>30 weapons</h2>
   <ul class="rack">
     <li><img src="img/weapon-cyclone.webp" width="128" height="128" alt="" loading="lazy" decoding="async">Cyclone</li>
     <li><img src="img/weapon-paladin-blade.webp" width="128" height="128" alt="" loading="lazy" decoding="async">Paladin Blade</li>
@@ -287,53 +279,54 @@ footer p+p{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
 
 <section class="heroes">
   <div class="wrap">
-    <h2>31 heroes to unlock</h2>
-    <p class="intro">Each one has their own stats and a passive that changes how you play. Here are twelve of them.</p>
+    <h2>31 heroes</h2>
   </div>
   <ul class="lineup" tabindex="0" aria-label="Heroes">
-    <li><img class="strip hero-s" src="img/hero-seraphel.webp" alt="Seraphel, knight-captain, a playable hero in DeadBonk" width="206" height="440" style="--f:4;--r:0.4682" loading="lazy" decoding="async"><h3>Seraphel</h3><p class="role">Knight-captain</p><p>Her oath brings a bigger, tougher horde every level.</p></li>
-    <li><img class="strip hero-s" src="img/hero-gorrak.webp" alt="Gorrak, orc war-leader, a playable hero in DeadBonk" width="236" height="440" style="--f:4;--r:0.5364" loading="lazy" decoding="async"><h3>Gorrak</h3><p class="role">Orc war-leader</p><p>Gains armor with every level.</p></li>
-    <li><img class="strip hero-s" src="img/hero-vesk.webp" alt="Vesk, faceless stranger, a playable hero in DeadBonk" width="249" height="440" style="--f:4;--r:0.5659" loading="lazy" decoding="async"><h3>Vesk</h3><p class="role">Faceless stranger</p><p>Gets a random rune each level.</p></li>
-    <li><img class="strip hero-s" src="img/hero-mavka.webp" alt="Mavka, forest spirit, a playable hero in DeadBonk" width="163" height="440" style="--f:4;--r:0.3705" loading="lazy" decoding="async"><h3>Mavka</h3><p class="role">Forest spirit</p><p>Marks enemies that explode when they die.</p></li>
-    <li><img class="strip hero-s" src="img/hero-castellan.webp" alt="Castellan, deserter in black plate, a playable hero in DeadBonk" width="222" height="440" style="--f:4;--r:0.5045" loading="lazy" decoding="async"><h3>Castellan</h3><p class="role">Deserter in black plate</p><p>Hits harder the lower her health gets.</p></li>
-    <li><img class="strip hero-s" src="img/hero-weldon.webp" alt="Weldon, scrap mech pilot, a playable hero in DeadBonk" width="271" height="440" style="--f:4;--r:0.6159" loading="lazy" decoding="async"><h3>Weldon</h3><p class="role">Scrap mech pilot</p><p>Crits more often with every level.</p></li>
-    <li><img class="strip hero-s" src="img/hero-ossarch.webp" alt="Ossarch, risen paladin, a playable hero in DeadBonk" width="219" height="440" style="--f:4;--r:0.4977" loading="lazy" decoding="async"><h3>Ossarch</h3><p class="role">Risen paladin</p><p>Builds up speed until something hits him.</p></li>
-    <li><img class="strip hero-s" src="img/hero-quill.webp" alt="Quill, court jester, a playable hero in DeadBonk" width="208" height="440" style="--f:4;--r:0.4727" loading="lazy" decoding="async"><h3>Quill</h3><p class="role">Court jester</p><p>Turns the gold he carries into damage.</p></li>
-    <li><img class="strip hero-s" src="img/hero-vespin.webp" alt="Vespin, plague doctor, a playable hero in DeadBonk" width="210" height="440" style="--f:4;--r:0.4773" loading="lazy" decoding="async"><h3>Vespin</h3><p class="role">Plague doctor</p><p>Earns extra XP.</p></li>
-    <li><img class="strip hero-s" src="img/hero-bram.webp" alt="Bram Brewguard, angry brewer, a playable hero in DeadBonk" width="289" height="440" style="--f:4;--r:0.6568" loading="lazy" decoding="async"><h3>Bram Brewguard</h3><p class="role">Angry brewer</p><p>Gets free chests as the run goes on.</p></li>
-    <li><img class="strip hero-s" src="img/hero-grimveil.webp" alt="Grimveil, undead soldier, a playable hero in DeadBonk" width="221" height="440" style="--f:4;--r:0.5023" loading="lazy" decoding="async"><h3>Grimveil</h3><p class="role">Undead soldier</p><p>Ignores a hit, then stuns whoever is near.</p></li>
-    <li><img class="strip hero-s" src="img/hero-skyeye.webp" alt="Skyeye, scout from elsewhere, a playable hero in DeadBonk" width="205" height="440" style="--f:4;--r:0.4659" loading="lazy" decoding="async"><h3>Skyeye</h3><p class="role">Scout from elsewhere</p><p>Charges a shock burst by moving.</p></li>
+    <li><img class="strip hero-s" src="img/hero-seraphel.webp" alt="Seraphel, knight-captain, a playable hero in DeadBonk" width="206" height="440" style="--f:4;--r:0.4682" loading="lazy" decoding="async"><h3>Seraphel</h3><p>Draws a bigger horde</p></li>
+    <li><img class="strip hero-s" src="img/hero-gorrak.webp" alt="Gorrak, orc war-leader, a playable hero in DeadBonk" width="236" height="440" style="--f:4;--r:0.5364" loading="lazy" decoding="async"><h3>Gorrak</h3><p>More armor every level</p></li>
+    <li><img class="strip hero-s" src="img/hero-vesk.webp" alt="Vesk, faceless stranger, a playable hero in DeadBonk" width="249" height="440" style="--f:4;--r:0.5659" loading="lazy" decoding="async"><h3>Vesk</h3><p>Random rune every level</p></li>
+    <li><img class="strip hero-s" src="img/hero-mavka.webp" alt="Mavka, forest spirit, a playable hero in DeadBonk" width="163" height="440" style="--f:4;--r:0.3705" loading="lazy" decoding="async"><h3>Mavka</h3><p>Makes enemies explode</p></li>
+    <li><img class="strip hero-s" src="img/hero-castellan.webp" alt="Castellan, deserter in black plate, a playable hero in DeadBonk" width="222" height="440" style="--f:4;--r:0.5045" loading="lazy" decoding="async"><h3>Castellan</h3><p>Stronger when nearly dead</p></li>
+    <li><img class="strip hero-s" src="img/hero-weldon.webp" alt="Weldon, scrap mech pilot, a playable hero in DeadBonk" width="271" height="440" style="--f:4;--r:0.6159" loading="lazy" decoding="async"><h3>Weldon</h3><p>Crits more every level</p></li>
+    <li><img class="strip hero-s" src="img/hero-ossarch.webp" alt="Ossarch, risen paladin, a playable hero in DeadBonk" width="219" height="440" style="--f:4;--r:0.4977" loading="lazy" decoding="async"><h3>Ossarch</h3><p>Faster until he’s hit</p></li>
+    <li><img class="strip hero-s" src="img/hero-quill.webp" alt="Quill, court jester, a playable hero in DeadBonk" width="208" height="440" style="--f:4;--r:0.4727" loading="lazy" decoding="async"><h3>Quill</h3><p>Turns gold into damage</p></li>
+    <li><img class="strip hero-s" src="img/hero-vespin.webp" alt="Vespin, plague doctor, a playable hero in DeadBonk" width="210" height="440" style="--f:4;--r:0.4773" loading="lazy" decoding="async"><h3>Vespin</h3><p>Extra XP</p></li>
+    <li><img class="strip hero-s" src="img/hero-bram.webp" alt="Bram Brewguard, angry brewer, a playable hero in DeadBonk" width="289" height="440" style="--f:4;--r:0.6568" loading="lazy" decoding="async"><h3>Bram Brewguard</h3><p>Free chests</p></li>
+    <li><img class="strip hero-s" src="img/hero-grimveil.webp" alt="Grimveil, undead soldier, a playable hero in DeadBonk" width="221" height="440" style="--f:4;--r:0.5023" loading="lazy" decoding="async"><h3>Grimveil</h3><p>Blocks a hit, then stuns</p></li>
+    <li><img class="strip hero-s" src="img/hero-skyeye.webp" alt="Skyeye, scout from elsewhere, a playable hero in DeadBonk" width="205" height="440" style="--f:4;--r:0.4659" loading="lazy" decoding="async"><h3>Skyeye</h3><p>Runs, then shocks</p></li>
   </ul>
 </section>
 
 <section class="wrap worlds">
   <h2>5 worlds, 20+ bosses</h2>
-  <p class="intro">The map is generated fresh every run. Find the portal, beat the boss it summons, then move on to a harder stage. Besides the three worlds below there’s Skjergard, a northern island ringed by sea cliffs, and the Wild Fields, a steppe full of monsters from Slavic folklore.</p>
   <ul class="maps">
-    <li class="w-woodland"><div class="view"><img class="map" src="img/world-woodland.webp" width="480" height="270" alt="Woodland, a map in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-blight-crown.webp" alt="The Blight Crown, boss of Woodland" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Woodland</h3><p>Green hills, castle ruins and a forest that has started to rot.</p><p class="role">Boss: The Blight Crown</p></li>
-    <li class="w-wastes"><div class="view"><img class="map" src="img/world-wastes.webp" width="480" height="270" alt="Wastes, a map in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-dune-arbiter.webp" alt="The Dune Arbiter, boss of Wastes" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Wastes</h3><p>Canyons, pyramids and sandstorms that swallow the view.</p><p class="role">Boss: The Dune Arbiter</p></li>
-    <li class="w-frostreach"><div class="view"><img class="map" src="img/world-frostreach.webp" width="480" height="270" alt="Frostreach, a map in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-glacial-tyrant.webp" alt="Glacial Tyrant, boss of Frostreach" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Frostreach</h3><p>Frozen lakes, ice cliffs and snowstorms.</p><p class="role">Boss: Glacial Tyrant</p></li>
+    <li><div class="view"><img class="map" src="img/world-woodland.webp" width="480" height="270" alt="Woodland in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-blight-crown.webp" alt="The Blight Crown, boss of Woodland" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Woodland</h3><p class="role">The Blight Crown</p></li>
+    <li><div class="view"><img class="map" src="img/world-wastes.webp" width="480" height="270" alt="Wastes in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-dune-arbiter.webp" alt="The Dune Arbiter, boss of Wastes" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Wastes</h3><p class="role">The Dune Arbiter</p></li>
+    <li><div class="view"><img class="map" src="img/world-frostreach.webp" width="480" height="270" alt="Frostreach in DeadBonk" loading="lazy" decoding="async"><img class="strip boss" src="img/boss-glacial-tyrant.webp" alt="Glacial Tyrant, boss of Frostreach" width="256" height="256" style="--f:4;--r:1.0000" loading="lazy" decoding="async"></div><h3>Frostreach</h3><p class="role">Glacial Tyrant</p></li>
+    <li><div class="view"><img class="map" src="img/world-void.webp" width="800" height="450" alt="The final arena in DeadBonk, with The Last Verdict in his portal" loading="lazy" decoding="async"></div><h3>The final arena</h3><p class="role">The Last Verdict</p></li>
   </ul>
 </section>
 
 <section class="wrap faq">
-  <h2>Common questions</h2>
+  <h2>Megabonk on mobile and Android: FAQ</h2>
   <div>
-    <details open><summary><h3>Is there a Megabonk mobile version?</h3></summary><p>Not an official one. As of December 2026 Megabonk is sold on Steam for Windows and Linux, and no Android or iOS release has been announced. DeadBonk is a separate Android game in the same genre.</p></details>
-    <details><summary><h3>Is there a safe Megabonk APK?</h3></summary><p>There is no official Megabonk APK, so a file with that name did not come from its developer. DeadBonk installs from Google Play like any other app.</p></details>
-    <details><summary><h3>Does DeadBonk have multiplayer?</h3></summary><p>Yes. Up to 4 players can share a run when their phones are on the same Wi-Fi network or connected to one phone’s hotspot. One player hosts and the others join. There is no matchmaking over the internet.</p></details>
-    <details><summary><h3>Is DeadBonk free?</h3></summary><p>Yes. It is free to download and play. It shows ads, and you can choose to watch reward videos for bonuses. There are no in-app purchases.</p></details>
-    <details><summary><h3>Can I play DeadBonk offline?</h3></summary><p>Yes. Solo runs work without a connection, and you never need an account.</p></details>
-    <details><summary><h3>Which phones can run it?</h3></summary><p>Android phones and tablets with Android 7.1 or newer.</p></details>
-    <details><summary><h3>Is DeadBonk on iPhone?</h3></summary><p>No, DeadBonk is only on Android right now. There is also a free browser demo on itch.io that you can play on a computer.</p></details>
-    <details><summary><h3>Did the Megabonk developer make DeadBonk?</h3></summary><p>No. Megabonk is made by vedinad. DeadBonk is made by Bogus Laves Games, with its own heroes, monsters, maps and story. The two are not affiliated.</p></details>
+    <details open><summary><h3>Is there a Megabonk mobile version?</h3></summary><p>No. As of December 2026 Megabonk is only on Steam for Windows and Linux, and no mobile version has been announced.</p></details>
+    <details><summary><h3>Can I play Megabonk on Android?</h3></summary><p>Only by streaming. If you own it on PC, Valve’s Steam Link app can stream it to an Android phone while the PC is on. For a game that runs on the phone itself, try DeadBonk.</p></details>
+    <details><summary><h3>Is there a Megabonk APK?</h3></summary><p>Not an official one. A file with that name did not come from the developer, so don’t install it. DeadBonk installs from Google Play.</p></details>
+    <details><summary><h3>Is Megabonk on iPhone or iOS?</h3></summary><p>No. DeadBonk isn’t on iPhone either, it’s Android only for now.</p></details>
+    <details><summary><h3>What mobile game is like Megabonk?</h3></summary><p>DeadBonk. It’s a 3D horde survivor for Android with automatic weapons, level-up choices, chests, shrines and giant bosses, plus co-op. It has its own heroes, monsters and maps.</p></details>
+    <details><summary><h3>Does DeadBonk have multiplayer?</h3></summary><p>Yes, co-op for up to 4 players on the same Wi-Fi or one phone’s hotspot. There is no matchmaking over the internet.</p></details>
+    <details><summary><h3>Is DeadBonk free?</h3></summary><p>Yes. It shows ads and has no in-app purchases.</p></details>
+    <details><summary><h3>Does DeadBonk work offline?</h3></summary><p>Yes, solo runs work without a connection.</p></details>
+    <details><summary><h3>Which phones can run DeadBonk?</h3></summary><p>Phones and tablets with Android 7.1 or newer.</p></details>
+    <details><summary><h3>Did the Megabonk developer make DeadBonk?</h3></summary><p>No. Megabonk is by vedinad, DeadBonk is by Bogus Laves Games. The two are not affiliated.</p></details>
   </div>
 </section>
 
 <section class="last">
   <img src="img/art-verdict-900.webp" srcset="img/art-verdict-900.webp 900w, img/art-verdict.webp 1672w" sizes="100vw" width="1672" height="941" alt="Seraphel faces the Last Verdict, the final boss, on a floating island" loading="lazy" decoding="async">
   <div class="wrap">
-    <h2>Download DeadBonk and bonk the dead</h2>
+    <h2>Go bonk the dead</h2>
     <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.blg.deadbonk&amp;referrer=utm_source%3Dgithub-pages%26utm_medium%3Dwebsite%26utm_campaign%3Dmegabonk-mobile%26utm_content%3Dfooter" rel="noopener"><svg viewBox="0 0 12 12" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h2v1h2v1h2v1h2v1h1v1h1v2h-1v1h-1v1H8v1H6v1H4v1H2z"/></svg>Get it on Google Play</a></div>
   </div>
 </section>
